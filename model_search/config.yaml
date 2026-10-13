@@ -1,39 +1,22 @@
-data_path: "Chronic_Data_Clean.csv"
+data_path: "../data/ML_training cohort.csv"
+validation_data_path: "../data/ML_validation_cohort.csv"
+data_dictionary_path: "../data/data_dictionary.csv"
 tabpfn_device: "auto"
 # auto, cpu, cuda
 
 scoring: "mcc"
 # accuracy, balanced_accuracy, f1_weighted, mcc
 
-oversampling: True
+oversampling: False
 # True, False
 
 model_selection:
   all_models: false
   selected_models:
-    - "RandomLabeling"
-    - "MajorityVote"
-    - "DecisionStump"
-    - "NaiveBayes"
-    - "QDA"
-    - "KNN"
-    - "RKNN"
-    - "LR"
-    - "RR"
-    - "SVC_linear"
-    - "SVC_poly"
-    - "SVC_sigmoid"
-    - "SVC_rbf"
-    - "DT"
-    - "Adaboost"
-    - "RF"
-    - "MLP"
-    - "XGB"
-    - "LGBM"
     - "Tab"
 
 
-number_of_trials: 50
+number_of_trials: 1
 
 seed: 42
 

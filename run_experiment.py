@@ -38,25 +38,25 @@ def parse_args():
     )
     parser.add_argument(
         "--data-path",
-        default=None,
+        default="./data/ML_training cohort.csv",
         help="Input CSV path. If omitted, the path in config.yaml is used.",
     )
     parser.add_argument(
         "--metrics",
         nargs="+",
-        default=["accuracy", "balanced_accuracy", "f1_weighted", "mcc"],
+        default=["balanced_accuracy"],
         help="Optimization metrics to run. Default: %(default)s",
     )
     parser.add_argument(
         "--oversampling",
         nargs="+",
-        default=["true", "false"],
+        default=["false"],
         help="SMOTE settings to run, using true/false values. Default: %(default)s",
     )
     parser.add_argument(
         "--n-runs",
         type=int,
-        default=10,
+        default=1,
         help="Number of repeated runs per metric/SMOTE configuration. Default: %(default)s",
     )
     parser.add_argument(
